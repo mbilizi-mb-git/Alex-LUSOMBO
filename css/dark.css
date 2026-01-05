@@ -1,0 +1,75 @@
+/* ===== THÈME SOMBRE ===== */
+body.dark-theme {
+    --text-color: #f0f0f0;
+    --text-light: #b0b0b0;
+    --bg-color: #121212;
+    --bg-secondary: #1e1e1e;
+    --bg-tertiary: #2d2d2d;
+    --border-color: #404040;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.dark-theme .header {
+    background-color: rgba(30, 30, 30, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.dark-theme .logo {
+    color: var(--text-color);
+}
+
+.dark-theme .hero {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.dark-theme .function-card,
+.dark-theme .contact-form,
+.dark-theme .chatbot-window,
+.dark-theme .mobile-menu-content {
+    background-color: var(--bg-secondary);
+}
+
+.dark-theme .detail-item,
+.dark-theme .quick-question {
+    background-color: var(--bg-tertiary);
+}
+
+.dark-theme .form-group input,
+.dark-theme .form-group textarea,
+.dark-theme .chatbot-input input {
+    background-color: var(--bg-tertiary);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+.dark-theme .form-group input:focus,
+.dark-theme .form-group textarea:focus,
+.dark-theme .chatbot-input input:focus {
+    box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.2);
+}
+
+.dark-theme .footer {
+    background-color: #0a0a0a;
+}
+
+.dark-theme .mobile-menu {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.dark-theme .theme-toggle,
+.dark-theme .mobile-theme-toggle {
+    color: var(--text-color);
+}
+
+.dark-theme .theme-toggle:hover {
+    background-color: var(--bg-tertiary);
+}
+
+.dark-theme .theme-toggle i::before {
+    content: "\f185"; /* Icône soleil pour thème sombre */
+}
+
+.dark-theme .mobile-theme-toggle i::before {
+    content: "\f185"; /* Icône soleil pour thème sombre */
+}
